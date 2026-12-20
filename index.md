@@ -1,7 +1,7 @@
 # Tabu 2027 Gizlilik Politikası
 
 **Geliştirici:** a0pia
-**İletişim:** a00gamesstudios@gmail.com
+**İletişim:** a00gamestudio@gmail.com
 **Son güncelleme:** 18 Aralık 2026
 
 ## Topladığımız veriler
